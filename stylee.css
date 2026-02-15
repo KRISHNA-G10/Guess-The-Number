@@ -1,0 +1,108 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.395);
+  font-family: "poppins", sans-serif;
+}
+.container {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3f4f4;
+  padding: 50px;
+  gap: 20px;
+  border-radius: 20px;
+  z-index: 1;
+}
+
+input {
+  font-size: 30px;
+  padding-left: 5px;
+  padding-right: 5px;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  outline: none;
+  border-radius: 10px;
+  border: none;
+  text-align: center;
+}
+h1 {
+  font-size: 40px;
+}
+#guess {
+  font-family: "poppins", sans-serif;
+  position: relative;
+  bottom: 20px;
+  background-color: #4988c4;
+  color: white;
+  padding-left: 100px;
+  padding-right: 100px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  border-radius: 10px;
+}
+#text {
+  font-size: 20px;
+  position: relative;
+  right: 190px;
+}
+.res {
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+#check {
+  font-size: 30px;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  padding-left: 30px;
+  padding-right: 30px;
+  border: none;
+  outline: none;
+  background-color: #4988c4;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+audio {
+  display: none;
+}
+.Answer {
+  width: 400px;
+  height: 300px;
+  padding: 50px;
+  background-color: aqua;
+  position: absolute;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Answer h1 {
+  position: relative;
+  top: 50px;
+  left: 70px;
+}
+#btn-restart button {
+  font-size: 30px;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border: none;
+  outline: none;
+  border-radius: 18px;
+  position: relative;
+  top: 70px;
+  left: 100px;
+  cursor: pointer;
+}
